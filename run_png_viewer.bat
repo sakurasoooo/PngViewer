@@ -1,0 +1,3 @@
+@echo off
+echo 启动PNG图片查看器...
+start "" "dist\PNG_Viewer.exe"
