@@ -1,5 +1,7 @@
 # PNG Image Viewer
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 一个简单的PNG图片浏览器，支持显示RGB图像和Alpha通道。
 
 ![PNG Image Viewer Screenshot](screenshot.png)
